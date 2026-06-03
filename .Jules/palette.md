@@ -1,0 +1,3 @@
+## 2024-05-24 - Added Focus States for Keyboard Accessibility
+**Learning:** Found that the app's links (buttons styled as links, nav links, etc.) lacked clear `:focus-visible` indicators. Without this, users navigating with a keyboard have no visual feedback on which element is currently focused, violating basic accessibility (a11y) principles.
+**Action:** Always ensure that interactive elements have a defined `:focus-visible` state using a prominent outline or style that contrasts well with the background.
