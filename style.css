@@ -38,6 +38,21 @@ a {
     color: inherit;
 }
 
+/* Accessibility: Focus visible styles */
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--primary-color);
+    outline-offset: 4px;
+    border-radius: 4px;
+}
+
+.section-dark a:focus-visible,
+.section-dark button:focus-visible,
+footer a:focus-visible,
+footer button:focus-visible {
+    outline-color: var(--text-light);
+}
+
 ul {
     list-style: none;
 }
