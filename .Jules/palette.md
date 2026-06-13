@@ -1,0 +1,3 @@
+## 2024-05-24 - Accessible CSS Mockups
+**Learning:** Purely CSS-based illustrations built with generic elements (like `div` structures) are entirely invisible to screen readers, meaning users miss out on important visual context.
+**Action:** When a CSS illustration conveys meaningful context (like the phone mockup in the hero section), apply `role="img"` to its container and provide an appropriate `aria-label` to ensure screen reader users receive an equivalent experience.
