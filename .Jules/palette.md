@@ -1,0 +1,3 @@
+## 2026-06-15 - Decorative Elements Accessibility
+**Learning:** Found that purely decorative CSS structures (like the `phone-mockup` made of skeleton divs) and standalone emoji icons used for visual flair were missing `aria-hidden="true"`. This can lead to confusing and cluttered screen reader experiences as they might try to interpret these non-semantic structures.
+**Action:** Always verify if visual/decorative elements add structural or semantic meaning. If not, add `aria-hidden="true"` to prevent screen readers from unnecessarily announcing them.
