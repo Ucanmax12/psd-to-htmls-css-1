@@ -1,0 +1,3 @@
+## 2024-06-17 - Hiding CSS Mockups from Screen Readers
+**Learning:** Purely CSS-based mockups (like the phone mockup in this app, which contains multiple empty divs like `.skeleton-line` and `.skeleton-box` for layout) add noise to the accessibility tree if not hidden.
+**Action:** Always add `aria-hidden="true"` to the parent container of pure CSS mockups or decorative structures to prevent screen readers from announcing empty or confusing layout elements.
