@@ -1,0 +1,3 @@
+## 2024-03-24 - Sticky Navbar Anchor Links Scroll Offset
+**Learning:** When using a sticky or fixed navbar, clicking on internal anchor links causes the browser to scroll the target element to the very top of the viewport. This results in the sticky navbar obscuring the heading or upper content of the target section. Using `scroll-padding-top` on the `html` element perfectly offsets the scroll position without needing hacky margin/padding adjustments or JavaScript.
+**Action:** Always verify anchor link scroll positioning when a design includes a sticky/fixed header. Measure the header's height and apply an equivalent (or slightly larger) `scroll-padding-top` to the `html` element to ensure section headings are fully visible upon jumping.
