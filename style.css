@@ -18,6 +18,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 75px;
 }
 
 body {
@@ -373,5 +374,9 @@ footer {
 
     .footer-links a {
         margin: 0 1rem;
+    }
+
+    html {
+        scroll-padding-top: 145px;
     }
 }
