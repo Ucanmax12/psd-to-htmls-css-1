@@ -1,0 +1,3 @@
+## 2026-06-27 - Sticky Navbar Anchor Links
+**Learning:** In projects with a sticky navbar, anchor links often obscure section headers behind the navbar when clicked. Setting `scroll-padding-top` on the `html` element to match the navbar height correctly offsets the scroll position. It is critical to measure and account for the responsive height of the navbar (e.g., desktop vs. mobile).
+**Action:** Always verify if a site uses a sticky navbar when implementing anchor navigation, measure its height across breakpoints (using dev tools or scripts), and apply appropriate `scroll-padding-top` in the CSS `html` selector.
