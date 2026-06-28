@@ -18,6 +18,7 @@
 
 html {
     scroll-behavior: smooth;
+    scroll-padding-top: 80px;
 }
 
 body {
@@ -340,6 +341,10 @@ footer {
 
 /* Responsive */
 @media (max-width: 768px) {
+    html {
+        scroll-padding-top: 150px;
+    }
+
     .navbar .container {
         flex-direction: column;
         gap: 1rem;
