@@ -1,0 +1,3 @@
+## 2024-06-28 - Anchor link navigation obscured by sticky navbar
+**Learning:** Sticky navbars cover up anchor-linked sections when navigating via internal links. The browser scrolls to the top of the section header without considering the height of a sticky nav, making the title invisible.
+**Action:** Always add `scroll-padding-top` to the `html` element to account for the sticky navbar height. Ensure responsive navbar heights are accounted for in mobile media queries.
