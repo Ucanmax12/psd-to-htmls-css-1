@@ -1,0 +1,3 @@
+## 2024-06-25 - Sticky Navbar and Anchor Links
+**Learning:** When using a sticky navbar with anchor links (like `#features`), the browser's default scroll behavior places the target element at the very top of the viewport, causing it to be hidden *under* the sticky navbar. This is poor UX as users miss the section headings.
+**Action:** Always add `scroll-padding-top` to the `html` element to account for the navbar's height. This value must be updated inside media queries to match any changes in the navbar's height on different screen sizes (e.g., mobile view where links wrap).
