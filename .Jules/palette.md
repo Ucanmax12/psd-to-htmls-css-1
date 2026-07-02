@@ -1,0 +1,3 @@
+## 2024-03-09 - Responsive Sticky Navbar Anchor Links
+**Learning:** When using sticky navbars that change height across breakpoints (e.g., stacked layout on mobile), relying on a single static `scroll-padding-top` value causes anchor links to position incorrectly. The padding must dynamically adapt using media queries to match the exact measured height of the sticky header at different viewport sizes.
+**Action:** Always measure the exact pixel height of the sticky navbar at all relevant breakpoints (e.g., using Playwright `bounding_box()`) and apply matching `scroll-padding-top` values to the `html` element inside the corresponding CSS media queries.
