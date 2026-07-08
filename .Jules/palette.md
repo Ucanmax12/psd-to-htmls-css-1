@@ -1,0 +1,3 @@
+## 2024-03-24 - Sticky Navbar Anchor Links Overlapping Content
+**Learning:** When using a sticky navbar and smooth scrolling, anchor links jump to sections but the navbar obscures the section headers (e.g. `<h2>`). The responsive navbar height changes from ~70px on desktop to ~138px on mobile, requiring dynamic offset.
+**Action:** Use `scroll-padding-top` on the `html` element set to the height of the sticky navbar (with a buffer). Remember to update this value inside `@media` queries if the navbar height changes for smaller screens.
